@@ -1,0 +1,41 @@
+{
+  "name": "create-expo-bootstrap",
+  "version": "1.0.0",
+  "description": "🚀 Production-ready Expo bootstrap with NativeWind, React Query, Zustand, Clerk auth and more. Zero config, one command.",
+  "bin": {
+    "create-expo-bootstrap": "./bin/index.js"
+  },
+  "files": [
+    "bin/",
+    "scripts/"
+  ],
+  "keywords": [
+    "expo",
+    "react-native",
+    "bootstrap",
+    "boilerplate",
+    "starter",
+    "template",
+    "nativewind",
+    "tailwind",
+    "react-query",
+    "zustand",
+    "clerk",
+    "typescript",
+    "expo-router"
+  ],
+  "author": "Veniamin Ryadnov",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/твой-username/create-expo-bootstrap"
+  },
+  "bugs": {
+    "url": "https://github.com/твой-username/create-expo-bootstrap/issues"
+  },
+  "homepage": "https://github.com/твой-username/create-expo-bootstrap#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "preferGlobal": true
+}
